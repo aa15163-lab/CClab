@@ -37,9 +37,6 @@ let boomTimer = 0;
 
 // sun
 let sun;
-function preload() {
-  sun = loadImage('sun.png.jpg');
-}
 let secretSun = false;
 
 // trees
